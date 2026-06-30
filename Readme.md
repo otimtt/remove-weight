@@ -19,19 +19,16 @@ Developed by **Timoteo** of **Timt**
 
 ## Usage
 
-1. Open PowerShell as Administrator.
-2. Allow script execution for the current session:
-   ```powershell
-   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-   ```
-3. Run the script:
-   ```powershell
-   .\Remove-Copilot.ps1
-   ```
-4. Confirm the prompt when asked.
-5. Reboot your computer once the script finishes.
+Open PowerShell as Administrator and run:
+
+```powershell
+irm https://raw.githubusercontent.com/otimtt/remove-weight/main/remove-copilot.ps1 | iex
+```
+
+Confirm the prompt when asked, then reboot your computer once the script finishes.
 
 ## Notes
 
 - The script asks for confirmation before making any changes. Answering anything other than `Y`/`Yes` cancels the operation with no changes made.
-- Windows Update may reinstall Copilot in future updates. If that happens, simply run the script again.
+- Windows Update may reinstall Copilot in future updates... 
+- If that happens, simply run the command again!
