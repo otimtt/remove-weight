@@ -2,7 +2,7 @@
 
 A PowerShell script that removes Microsoft Copilot from Windows 10, with an interactive confirmation prompt and a styled terminal interface.
 
-Developed by **Timoteo** of **Timt**
+Developed by **Timóteo** of **Timt**
 
 ## What it does
 
@@ -22,7 +22,7 @@ Developed by **Timoteo** of **Timt**
 Open PowerShell as Administrator and run:
 
 ```powershell
-irm https://raw.githubusercontent.com/otimtt/remove-weight/main/remove-copilot.ps1 | iex
+irm https://raw.githubusercontent.com/timoteofish/remove-weight/main/remove-copilot.ps1 | iex
 ```
 
 Confirm the prompt when asked, then reboot your computer once the script finishes.
