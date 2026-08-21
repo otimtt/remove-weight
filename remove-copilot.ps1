@@ -123,4 +123,4 @@ Write-Host "   A reboot is recommended to ensure all changes take effect." -Fore
 Write-Host "`   Windows Update may reinstall Copilot in future updates." -ForegroundColor DarkYellow
 Write-Host "   If that happens, just run this script again." -ForegroundColor DarkYellow
 Write-Host "`n$('═' * 50)" -ForegroundColor DarkMagenta
-Write-Host "   Timt © $(Get-Date -Format yyyy)`n" -ForegroundColor DarkGray
+Write-Host "   Timóteo © $(Get-Date -Format yyyy)`n" -ForegroundColor DarkGray
